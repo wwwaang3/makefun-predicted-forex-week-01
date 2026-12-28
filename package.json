@@ -1,0 +1,12 @@
+{
+  "name": "crestline-fx",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous multi-pair FX bot with volatility-targeted cross-sectional mean reversion, slow TSMOM, spread gating, and strict MPPM drawdown caps for predicted-forex-week-01.",
+  "scripts": {
+    "bot": "node bot/runner.mjs --live",
+    "dry-run": "node bot/runner.mjs --dry-run",
+    "backtest": "node bot/backtest.mjs"
+  }
+}
